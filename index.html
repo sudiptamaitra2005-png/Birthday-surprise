@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Surprise 🎂</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- FLOATING BACKGROUND -->
+    <div id="floating-hearts"></div>
+
+    <!-- SCREEN 1: PASSCODE -->
+    <div class="screen active" id="screen1">
+
+        <div class="passcode-box">
+
+            <div class="photo-frame">
+                <img src="myphoto.jpg" alt="Memory">
+            </div>
+
+            <div class="keypad-container">
+
+                <p class="small-title">A LITTLE SURPRISE FOR YOU 💝</p>
+                <p class="passcode-title">ENTER PASSCODE</p>
+
+                <div class="pin-dots">
+                    <span class="dot" id="dot1"></span>
+                    <span class="dot" id="dot2"></span>
+                    <span class="dot" id="dot3"></span>
+                    <span class="dot" id="dot4"></span>
+                </div>
+
+                <div class="keypad">
+
+                    <button class="key" onclick="pressKey('1')">1</button>
+                    <button class="key" onclick="pressKey('2')">2</button>
+                    <button class="key" onclick="pressKey('3')">3</button>
+
+                    <button class="key" onclick="pressKey('4')">4</button>
+                    <button class="key" onclick="pressKey('5')">5</button>
+                    <button class="key" onclick="pressKey('6')">6</button>
+
+                    <button class="key" onclick="pressKey('7')">7</button>
+                    <button class="key" onclick="pressKey('8')">8</button>
+                    <button class="key" onclick="pressKey('9')">9</button>
+
+                    <button class="key zero-btn" onclick="pressKey('0')">0</button>
+
+                </div>
+
+                <p class="hint">✨ Enter the secret 4-digit code ✨</p>
+
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- SCREEN 2: BIRTHDAY MESSAGE -->
+    <div class="screen" id="screen2">
+
+        <div class="gallery-wrapper">
+
+            <div class="card-message">
+
+                <div class="sparkle">✨</div>
+
+                <h1 id="bday-title">
+                    Happy Birthday!
+                </h1>
+
+                <h2 id="bday-subtitle">
+                    Wishing you the most beautiful day 💖
+                </h2>
+
+                <p id="bday-msg">
+                    May your day be filled with endless laughter,
+                    unforgettable moments, beautiful memories,
+                    and all the love in the world.
+                    Keep shining bright! 🌟
+                </p>
+
+            </div>
+
+
+            <!-- 10 PHOTO POLAROID GALLERY -->
+            <div class="polaroid-gallery" id="polaroid-container">
+
+                <div class="polaroid">
+                    <img src="photo1.jpeg" alt="Memory 1">
+                    <span>Beautiful Memory 💕</span>
+                </div>
+
+                <div class="polaroid">
+                    <img src="photo2.jpeg" alt="Memory 2">
+                    <span>Best Moments ✨</span>
+                </div>
+
+                <div class="polaroid">
+                    <img src="photo3.jpeg" alt="Memory 3">
+                    <span>Always Smiling 😊</span>
+                </div>
+
+                <div class="polaroid">
+                    <img src="photo4.jpeg" alt="Memory 4">
+                    <span>Sweet Memories 💖</span>
+                </div>
+
+                <div class="polaroid">
+                    <img src="photo5.jpeg" alt="Memory 5">
+                    <span>Good Times 🌸</span>
+                </div>
+
+                <div class="polaroid">
+                    <img src="photo6.jpeg" alt="Memory 6">
+                    <span>Special Day 💫</span>
+                </div>
+
+                <div class="polaroid">
+                    <img src="photo7.jpeg" alt="Memory 7">
+                    <span>Never Forget 💕</span>
+                </div>
+
+                <div class="polaroid">
+                    <img src="photo8.jpeg" alt="Memory 8">
+                    <span>So Much Fun 🎀</span>
+                </div>
+
+                <div class="polaroid">
+                    <img src="photo9.jpeg" alt="Memory 9">
+                    <span>Precious Moments 🥰</span>
+                </div>
+
+                <div class="polaroid">
+                    <img src="photo10.jpeg" alt="Memory 10">
+                    <span>Forever Special ❤️</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <button class="nav-btn" onclick="switchScreen(3)">
+            Make a wish... ✨
+        </button>
+
+    </div>
+
+
+    <!-- SCREEN 3: MAKE A WISH -->
+    <div class="screen dark-theme" id="screen3">
+
+        <div class="stars"></div>
+
+        <h2 class="wish-title">
+            Make a wish... 🌙
+        </h2>
+
+        <p class="sub-text">
+            Tap the cake to blow out the candles ✨
+        </p>
+
+        <div class="cake-area" onclick="blowCandles()">
+
+            <div class="candles">
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+            </div>
+
+            <div class="cake">
+                🎂
+            </div>
+
+        </div>
+
+        <p class="tap-text">
+            Tap the cake ✨
+        </p>
+
+    </div>
+
+
+    <!-- SCREEN 4: BIG CELEBRATION -->
+    <div class="screen celebration-screen" id="screen4">
+
+        <div id="confetti-container"></div>
+
+        <div class="balloon balloon1">🎈</div>
+        <div class="balloon balloon2">🎈</div>
+        <div class="balloon balloon3">🎈</div>
+        <div class="balloon balloon4">🎈</div>
+
+        <div class="celebration-content">
+
+            <div class="celebration-sparkles">
+                ✨ 🎉 ✨
+            </div>
+
+            <h1 class="celebration-title">
+                HAPPY
+            </h1>
+
+            <h1 class="celebration-title birthday-word">
+                BIRTHDAY!
+            </h1>
+
+            <h2 class="celebration-subtitle">
+                Sudipta! 💖
+            </h2>
+
+            <p class="celebration-message">
+                May this new year of your life bring you
+                endless happiness, success, love and
+                countless beautiful memories! 🌸
+            </p>
+
+            <div class="big-cake">
+                🎂
+            </div>
+
+            <div class="love-text">
+                With lots of love ❤️
+            </div>
+
+            <button class="nav-btn replay-btn" onclick="replay()">
+                Replay 🔄
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
